@@ -1,7 +1,12 @@
 %% Бельтюков АА ЛР1
 clc;
 close all;
-A = "C:\Users\Insanewave\Desktop\MATLAB_CV\Work\Lab1_pictures\Pictures\FRM002.BMP" %%Путь к нашей картинке
+
+ScriptDir = fileparts(mfilename('fullpath'));
+ProjectDir = fileparts(ScriptDir);
+PicturesDir = fullfile(ProjectDir, 'Work', 'Lab1_pictures', 'Pictures');
+
+A = fullfile(PicturesDir, 'FRM002.BMP'); %%Путь к нашей картинке
 
 %%Читаем картинку, можем впринципе выбрать uint8 но double 
 im = im2double(imread(A));
@@ -17,7 +22,7 @@ figure
 imshow(imC)
 axis on;%%Включаем оси ТОЛЬКо для графика сверху
 title('Ручной кроп');
-imwrite(imC, 'LR1/Cropped_A.bmp')
+imwrite(imC, fullfile(ScriptDir, 'Cropped_A.bmp'))
 pause(3)
 figure
 Crop_Destination = [400, 140, 100, 100];%Вектор обозначающий верхний левый угол кропа и размер кропа как (Y, X, Ycr, Xcr) 
@@ -45,13 +50,13 @@ title('Двумерная функция яркости');
 pause(3)
 %%Последовательность кадров
 figure
-hImg = imshow(imread('Work/Lab1_pictures/Pictures/FRM001.BMP'))
+hImg = imshow(imread(fullfile(PicturesDir, 'FRM001.BMP')))
 title('Последовательность кадров');
 
 %%Цикл вывода
 
 for i = 1:50
-        filename = sprintf('Work/Lab1_pictures/Pictures/FRM%03d.BMP', i)
+        filename = fullfile(PicturesDir, sprintf('FRM%03d.BMP', i))
         %%Вот тут проходимся в цикле по всем кадром от 1 до 100 тактируя строчку 
         % %03d здесь это "дырка" для спринтф чтобы оно ставило вместо этого
         % спецификатора номер в соответсвии с номером цикла и как минимум
