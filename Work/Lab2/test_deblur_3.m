@@ -23,10 +23,10 @@ else
     final_cols = num_cols;
 end;
 Image = Image(init_rows:final_rows,init_cols:final_cols);
-blur_type = 'motion'; % vvedite stroku
-init_parameter = 5; % vvedite chislo
-step_parameter = 5; % vvedite chislo
-final_parameter = 25; % vvedite chislo
+blur_type = 'gaussian'; % vvedite stroku
+init_parameter = 1; % vvedite chislo
+step_parameter = 1; % vvedite chislo
+final_parameter = 5; % vvedite chislo
 for i = 1 : 5
     switch lower(blur_type)
         case 'motion'

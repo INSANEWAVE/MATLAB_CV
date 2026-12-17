@@ -1,0 +1,17 @@
+project:
+  type: default
+  output-dir: output
+
+lang: ru-RU
+
+format:
+  docx:
+    reference-doc: reference.docx
+    toc: true
+    toc-title: "СОДЕРЖАНИЕ"
+    toc-depth: 3
+    number-sections: true
+    number-depth: 3
+    fig-cap-location: bottom
+    tbl-cap-location: top
+    highlight-style: monochrome

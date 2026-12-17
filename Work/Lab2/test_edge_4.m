@@ -1,5 +1,5 @@
 close all; clear;
-Image = imread('L:\Labor\Техническое зрение\Lab2\izobr1.bmp'); % vvedite stroku
+Image = imread('C:\Users\Insanewave\Desktop\MATLAB_CV\Work\Lab2\izobr1.BMP'); % vvedite stroku
 
 if size(Image,3)>1
     Image = rgb2gray(Image);
@@ -13,9 +13,9 @@ figure; imshow(Image); title('Original Image');
 [E_C, threshold_c] = edge(Image,'canny');
 SumE = im2double(E_S) + im2double(E_P) + im2double(E_R) + im2double(E_L) + im2double(E_C);
 E_T = SumE > 2;
-method = 'log'; % vvedite stroku
-init_threshold = 0.002 ; % vvedite chislo
-final_threshold =  0.02; % vvedite chislo
+method = 'prewitt'; % vvedite stroku
+init_threshold = 0.01 ; % vvedite chislo
+final_threshold =  0.1; % vvedite chislo
 % step_threshold = 0.1; % vvedite chislo
 step_threshold = (final_threshold-init_threshold)/9;
 for i = 1 : 10
