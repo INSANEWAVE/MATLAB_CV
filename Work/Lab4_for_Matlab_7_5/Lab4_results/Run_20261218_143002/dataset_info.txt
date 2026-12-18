@@ -1,0 +1,9 @@
+Лабораторная работа №4 — сведения об исходных данных
+
+Seq1: C:\Users\Insanewave\Desktop\MATLAB_CV\Work\Lab4_for_Matlab_7_5\Seq1
+Число кадров: 150
+Размер кадра: 768 x 576 пикселей
+
+Sec2: C:\Users\Insanewave\Desktop\MATLAB_CV\Work\Lab4_for_Matlab_7_5\Sec2
+Число кадров: 88
+Размер кадра: 768 x 576 пикселей
